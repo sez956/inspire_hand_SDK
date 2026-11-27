@@ -1,0 +1,160 @@
+{
+  "declared_model": "RH56DFTP-2L",
+  "transport": "com / vendor RS485",
+  "port": "COM18",
+  "adapter_serial": "REDACTED_ADAPTER_SN",
+  "baud": 115200,
+  "hand_id": 1,
+  "device_serial_number": "not established",
+  "motion_commands_sent": false,
+  "ftdi_original_latency_ms": null,
+  "id_raw_hex": "01",
+  "angle_raw": [
+    869,
+    873,
+    837,
+    778,
+    216,
+    303
+  ],
+  "force_g_equivalent": [
+    -9,
+    21,
+    31,
+    33,
+    89,
+    59
+  ],
+  "current_mA": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "error_code": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "status_code": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "temperature_C": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    42
+  ],
+  "speed_set": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "force_limit_set": [
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000
+  ],
+  "ok": true,
+  "transactions": [
+    {
+      "address": 1000,
+      "command": 17,
+      "tx_hex": "eb90010411e8030102",
+      "rx_hex": "90eb010411e8030102",
+      "tx_monotonic_ns": 190605072235200,
+      "rx_monotonic_ns": 190605086800100,
+      "rtt_ms": 14.5649
+    },
+    {
+      "address": 1546,
+      "command": 17,
+      "tx_hex": "eb900104110a060c32",
+      "rx_hex": "90eb010f110a066503690345030a03d8002f0162",
+      "tx_monotonic_ns": 190605086827000,
+      "rx_monotonic_ns": 190605102775400,
+      "rtt_ms": 15.9484
+    },
+    {
+      "address": 1582,
+      "command": 17,
+      "tx_hex": "eb900104112e060c56",
+      "rx_hex": "90eb010f112e06f7ff15001f00210059003b0034",
+      "tx_monotonic_ns": 190605102796600,
+      "rx_monotonic_ns": 190605118846300,
+      "rtt_ms": 16.0497
+    },
+    {
+      "address": 1594,
+      "command": 17,
+      "tx_hex": "eb900104113a060c62",
+      "rx_hex": "90eb010f113a0600000000000000000000000061",
+      "tx_monotonic_ns": 190605118872400,
+      "rx_monotonic_ns": 190605134750400,
+      "rtt_ms": 15.878
+    },
+    {
+      "address": 1606,
+      "command": 17,
+      "tx_hex": "eb9001041146060668",
+      "rx_hex": "90eb010911460600000000000067",
+      "tx_monotonic_ns": 190605134772700,
+      "rx_monotonic_ns": 190605150778200,
+      "rtt_ms": 16.0055
+    },
+    {
+      "address": 1612,
+      "command": 17,
+      "tx_hex": "eb900104114c06066e",
+      "rx_hex": "90eb0109114c0602020202020279",
+      "tx_monotonic_ns": 190605150800100,
+      "rx_monotonic_ns": 190605166727400,
+      "rtt_ms": 15.9273
+    },
+    {
+      "address": 1618,
+      "command": 17,
+      "tx_hex": "eb9001041152060674",
+      "rx_hex": "90eb01091152062a2a2a2a2a2a6f",
+      "tx_monotonic_ns": 190605166742800,
+      "rx_monotonic_ns": 190605182751900,
+      "rtt_ms": 16.0091
+    },
+    {
+      "address": 1522,
+      "command": 17,
+      "tx_hex": "eb90010411f2050c19",
+      "rx_hex": "90eb010f11f205e803e803e803e803e803e8039a",
+      "tx_monotonic_ns": 190605182765500,
+      "rx_monotonic_ns": 190605198838700,
+      "rtt_ms": 16.0732
+    },
+    {
+      "address": 1498,
+      "command": 17,
+      "tx_hex": "eb90010411da050c01",
+      "rx_hex": "90eb010f11da05d007d007d007d007d007d0070a",
+      "tx_monotonic_ns": 190605198853100,
+      "rx_monotonic_ns": 190605214960200,
+      "rtt_ms": 16.1071
+    }
+  ]
+}

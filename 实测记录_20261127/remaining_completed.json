@@ -1,0 +1,6 @@
+{
+  "completed": true,
+  "readonly_continuation": true,
+  "previous_80Hz_state_run_interrupted": true,
+  "reason": "transient temperature report not reproduced in low-rate checks"
+}

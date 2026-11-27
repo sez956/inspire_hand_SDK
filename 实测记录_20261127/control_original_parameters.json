@@ -1,0 +1,80 @@
+{
+  "speed": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "force": [
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000
+  ],
+  "before": {
+    "host_rx_unix_ns": 1795761401502532400,
+    "host_start_monotonic_ns": 191627750242700,
+    "host_end_monotonic_ns": 191627768558500,
+    "angle_raw": [
+      869,
+      872,
+      837,
+      858,
+      637,
+      139
+    ],
+    "force_g_equivalent": [
+      1,
+      27,
+      41,
+      39,
+      92,
+      36
+    ],
+    "force_N_equivalent": [
+      0.0098,
+      0.2648,
+      0.4021,
+      0.3825,
+      0.9022,
+      0.353
+    ],
+    "current_mA": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "error_code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status_code": [
+      255,
+      255,
+      255,
+      2,
+      2,
+      2
+    ],
+    "temperature_C": [
+      42,
+      42,
+      42,
+      42,
+      42,
+      40
+    ],
+    "timestamp_source": "host; sequential reads; no device sample timestamp"
+  }
+}

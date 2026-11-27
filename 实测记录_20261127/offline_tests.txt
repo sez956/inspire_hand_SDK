@@ -1,0 +1,21 @@
+test_default_cli_is_read_only (test_hand_quickstart.ProtocolTests.test_default_cli_is_read_only) ... ok
+test_fragmented_read_and_mbap (test_hand_quickstart.ProtocolTests.test_fragmented_read_and_mbap) ... ok
+test_full_resistive_address_steps (test_hand_quickstart.ProtocolTests.test_full_resistive_address_steps) ... ok
+test_mask_serialization_and_bounds (test_hand_quickstart.ProtocolTests.test_mask_serialization_and_bounds) ... ok
+test_modbus_exception_rejected (test_hand_quickstart.ProtocolTests.test_modbus_exception_rejected) ... ok
+test_out_of_range_current_is_not_a_physical_value (test_hand_quickstart.ProtocolTests.test_out_of_range_current_is_not_a_physical_value) ... ok
+test_signed_force_and_packed_status (test_hand_quickstart.ProtocolTests.test_signed_force_and_packed_status) ... ok
+test_wrong_transaction_rejected (test_hand_quickstart.ProtocolTests.test_wrong_transaction_rejected) ... ok
+test_parameter_masks_not_accepted_without_documented_support (test_measurements.MeasurementTests.test_parameter_masks_not_accepted_without_documented_support) ... ok
+test_percentiles_are_nearest_rank (test_measurements.MeasurementTests.test_percentiles_are_nearest_rank) ... ok
+test_trial_does_not_claim_device_freshness (test_measurements.MeasurementTests.test_trial_does_not_claim_device_freshness) ... ok
+test_trial_records_failure_without_pretending_completed (test_measurements.MeasurementTests.test_trial_records_failure_without_pretending_completed) ... ok
+test_uart_fragmented_packet_and_checksum (test_measurements.MeasurementTests.test_uart_fragmented_packet_and_checksum) ... ok
+test_uart_signed_words (test_measurements.MeasurementTests.test_uart_signed_words) ... ok
+test_uart_wrong_checksum_rejected (test_measurements.MeasurementTests.test_uart_wrong_checksum_rejected) ... ok
+test_uart_wrong_id_rejected (test_measurements.MeasurementTests.test_uart_wrong_id_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.032s
+
+OK

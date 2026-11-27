@@ -1,0 +1,2043 @@
+{
+  "test": "low_speed_index_only",
+  "index": 3,
+  "raw_step": 20,
+  "user_confirmed_clearance": true,
+  "serial_number_not_verified": true,
+  "before": {
+    "host_rx_unix_ns": 1795761119226398400,
+    "host_start_monotonic_ns": 191345474120700,
+    "host_end_monotonic_ns": 191345492335700,
+    "angle_raw": [
+      869,
+      872,
+      837,
+      860,
+      637,
+      139
+    ],
+    "force_g_equivalent": [
+      0,
+      27,
+      39,
+      26,
+      92,
+      35
+    ],
+    "force_N_equivalent": [
+      0.0,
+      0.2648,
+      0.3825,
+      0.255,
+      0.9022,
+      0.3432
+    ],
+    "current_mA": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "error_code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status_code": [
+      255,
+      255,
+      255,
+      2,
+      2,
+      2
+    ],
+    "temperature_C": [
+      42,
+      42,
+      42,
+      42,
+      42,
+      40
+    ],
+    "timestamp_source": "host; sequential reads; no device sample timestamp"
+  },
+  "original_speed": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "original_force": [
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000
+  ],
+  "command_target": [
+    -1,
+    -1,
+    -1,
+    860,
+    -1,
+    -1
+  ],
+  "command_rtt_ms": 1.4079,
+  "first_observed_change_ms": 181.5391,
+  "first_within_5_raw_ms": 252.8253,
+  "motion_feedback_confirmed": true,
+  "final_outbound_angle": 879,
+  "after_return": {
+    "host_rx_unix_ns": 1795761123267038000,
+    "host_start_monotonic_ns": 191349529587700,
+    "host_end_monotonic_ns": 191349532825100,
+    "angle_raw": [
+      869,
+      872,
+      837,
+      858,
+      637,
+      139
+    ],
+    "force_g_equivalent": [
+      0,
+      27,
+      39,
+      41,
+      92,
+      35
+    ],
+    "force_N_equivalent": [
+      0.0,
+      0.2648,
+      0.3825,
+      0.4021,
+      0.9022,
+      0.3432
+    ],
+    "current_mA": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "error_code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status_code": [
+      255,
+      255,
+      255,
+      1,
+      2,
+      2
+    ],
+    "temperature_C": [
+      42,
+      42,
+      42,
+      42,
+      42,
+      40
+    ],
+    "timestamp_source": "host; sequential reads; no device sample timestamp"
+  },
+  "return_error_raw": -2,
+  "parameters_restored": true,
+  "final_state": {
+    "host_rx_unix_ns": 1795761123272008900,
+    "host_start_monotonic_ns": 191349534997100,
+    "host_end_monotonic_ns": 191349538112400,
+    "angle_raw": [
+      869,
+      872,
+      837,
+      858,
+      637,
+      139
+    ],
+    "force_g_equivalent": [
+      0,
+      27,
+      39,
+      41,
+      92,
+      35
+    ],
+    "force_N_equivalent": [
+      0.0,
+      0.2648,
+      0.3825,
+      0.4021,
+      0.9022,
+      0.3432
+    ],
+    "current_mA": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "error_code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status_code": [
+      255,
+      255,
+      255,
+      1,
+      2,
+      2
+    ],
+    "temperature_C": [
+      42,
+      42,
+      42,
+      42,
+      42,
+      40
+    ],
+    "timestamp_source": "host; sequential reads; no device sample timestamp"
+  },
+  "feedback_series": [
+    {
+      "elapsed_ms": 19.9214,
+      "index_angle": 860,
+      "delta_raw": 0,
+      "index_force_g": 26,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        860,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 58.7199,
+      "index_angle": 860,
+      "delta_raw": 0,
+      "index_force_g": 26,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        860,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 95.3453,
+      "index_angle": 860,
+      "delta_raw": 0,
+      "index_force_g": 22,
+      "index_current_mA": 65483,
+      "angles": [
+        869,
+        872,
+        837,
+        860,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 139.3626,
+      "index_angle": 862,
+      "delta_raw": 2,
+      "index_force_g": 17,
+      "index_current_mA": 65465,
+      "angles": [
+        869,
+        872,
+        837,
+        862,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 181.5391,
+      "index_angle": 869,
+      "delta_raw": 9,
+      "index_force_g": 16,
+      "index_current_mA": 65489,
+      "angles": [
+        869,
+        872,
+        837,
+        869,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 218.8479,
+      "index_angle": 874,
+      "delta_raw": 14,
+      "index_force_g": 16,
+      "index_current_mA": 302,
+      "angles": [
+        869,
+        872,
+        837,
+        874,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 252.8253,
+      "index_angle": 878,
+      "delta_raw": 18,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        878,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 294.1169,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 326.7364,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 357.4536,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 388.611,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 419.5409,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 450.357,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 481.5429,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 512.2713,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 543.6148,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 574.6159,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 605.4086,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 636.6493,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 667.6987,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 698.7593,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 729.3413,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 760.4414,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 791.5875,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 822.3505,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 853.476,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 884.6069,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 915.4523,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 946.5172,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 977.5809,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1008.3596,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1039.2659,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1070.2642,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1100.9852,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1132.7503,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1163.469,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1194.8007,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1225.5745,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1256.7306,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1287.4037,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1318.1304,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1349.6439,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1380.3923,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1411.2088,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1442.7142,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1473.753,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1504.5931,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1535.4356,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1567.0446,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1597.1188,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1628.6794,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1659.4561,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1691.157,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1721.7886,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1752.79,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1783.6608,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1814.6055,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1845.8396,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1876.3868,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1907.5313,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1938.2812,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 1969.2088,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2000.3842,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2031.5422,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2062.6887,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2093.632,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2124.621,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2155.4859,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2186.7681,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2217.4649,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2248.632,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2279.6919,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2310.7078,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2341.544,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2372.3869,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2403.5526,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2434.7448,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2465.2889,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 19,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "elapsed_ms": 2496.3391,
+      "index_angle": 879,
+      "delta_raw": 19,
+      "index_force_g": 18,
+      "index_current_mA": 0,
+      "angles": [
+        869,
+        872,
+        837,
+        879,
+        637,
+        139
+      ],
+      "errors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

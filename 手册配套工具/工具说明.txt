@@ -1,0 +1,44 @@
+灵巧手接入与控制速查 配套工具
+
+目标：本地 SDK 2025_09_12 的 RH56DFTP 寄存器布局。
+由本次手册编写补充，不是因时官方 SDK。
+已在 2026-11-27 的 RH56DFTP-2L 上验证网口、串口、全手压阻读取和食指小幅动作。
+设备按用户提供型号登记，SN 未核，固件探测原值 0x0118。
+
+Python 3 标准库即可运行，无需安装额外包。
+在 SDK 根目录打开终端，Windows 示例：
+
+python "手册配套工具\hand_quickstart.py" --help
+python "手册配套工具\hand_quickstart.py" --ip 192.168.11.210
+
+默认只读取状态。只有完成手册 2.3 的检查后才使用 --move，
+它会把食指设置为低速、低力阈值，并改变约 20 个 raw 单位的角度目标。
+程序不自动回到初始角度，不保存 Flash，不修改 IP、ID 或波特率。
+
+只读批次频率和 RTT 测量：
+python "手册配套工具\hand_quickstart.py" --measure angle --hz 10 --duration 60 --csv angle_10Hz.csv
+python "手册配套工具\hand_quickstart.py" --measure state --hz 10 --duration 60 --csv state_10Hz.csv
+python "手册配套工具\hand_quickstart.py" --measure resistive --hz 10 --duration 60 --csv touch_10Hz.csv
+
+resistive 只用于已确认的压阻式配置；capacitive 只用于本地 TS 电容配置。
+响应批次率不是已确认的设备新样本率，主机 RTT 不是单向采样延迟。
+工具遇到协议错误或超时会退出；中断的测试不计为稳定通过。
+
+离线测试，不连接真实灵巧手：
+进入手册配套工具目录后：python -m unittest test_hand_quickstart test_measurements -v
+
+Windows 原生串口只读探测，无需 pyserial：
+python "手册配套工具\hand_rs485_test.py" --transport com --port COM18 --baud 115200 --id 1 --out probe.json
+
+分阶段测量：hardware_suite.py 需要显式选择阶段。
+只读阶段为 sweep、baseline、serial、stable、touch_event。
+motion、controls、remaining 会写入目标或参数，必须先确认固定与周边安全。
+不要同时运行上位机或多个设备控制程序。它不是安全认证急停程序。
+重复同名阶段会覆盖脚本旁 hardware_test_20261127_COM18 子目录同名输出，注意另存。
+
+电流超出文档 0~2000 mA 时，网口工具 current_mA 置 null；
+current_raw_u16 保留原字，current_signed_i16_candidate 仅提供候选解释，需厂商确认。
+历史测试版本在实测记录_20261127\measurement_sources，历史日志不追改。
+contact_validation.py 的采集与数值分析只用标准库；可选热力图生成需 Pillow。
+
+手册和参考截图都不能替代实机铭牌、配置单、固件和随货机械图。

@@ -1,0 +1,25 @@
+# Generated outputs and local editor state
+**/.git/
+**/.idea/
+**/.vscode/
+**/.vs/
+**/__pycache__/
+**/.pytest_cache/
+**/build/
+**/devel/
+**/install/
+**/logs/
+*.pyc
+*.pyo
+*.o
+*.obj
+*.pdb
+*.tmp
+*.log
+~$*
+
+# Private local material is intentionally not published
+当日四代手SN序号记录.txt
+network_config.json
+*_排版前备份.docx
+*_GitHub链接替换前备份.docx

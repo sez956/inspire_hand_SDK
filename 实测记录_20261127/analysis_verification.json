@@ -1,0 +1,257 @@
+[
+  {
+    "name": "baseline_angle_10Hz",
+    "rows": 601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "baseline_state_10Hz",
+    "rows": 601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "baseline_touch_10Hz",
+    "rows": 601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "baseline_write_angle_10Hz",
+    "rows": 601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_baseline",
+    "rows": 101,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_final_release",
+    "rows": 51,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_held_index",
+    "rows": 61,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_held_palm",
+    "rows": 61,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_index",
+    "rows": 151,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_palm",
+    "rows": 151,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "contact_release",
+    "rows": 51,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "maximum_write_angle_command",
+    "rows": 48985,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "maximum_write_force_parameter",
+    "rows": 47757,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "maximum_write_speed_parameter",
+    "rows": 50045,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "serial_angle_default_10Hz",
+    "rows": 601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "serial_angle_maximum",
+    "rows": 3752,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_angle_100Hz_run1",
+    "rows": 5983,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_angle_100Hz_run2",
+    "rows": 5993,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_angle_100Hz_run3",
+    "rows": 5995,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_state_80Hz_run1",
+    "rows": 4738,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_state_80Hz_run2",
+    "rows": 4732,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "stable_state_80Hz_run3",
+    "rows": 2686,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_angle_100Hz",
+    "rows": 301,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_angle_200Hz",
+    "rows": 519,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_angle_50Hz",
+    "rows": 151,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_100Hz",
+    "rows": 291,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_10Hz",
+    "rows": 31,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_20Hz",
+    "rows": 61,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_30Hz",
+    "rows": 91,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_40Hz",
+    "rows": 121,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_50Hz",
+    "rows": 151,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_60Hz",
+    "rows": 181,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_state_80Hz",
+    "rows": 241,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_10Hz",
+    "rows": 31,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_15Hz",
+    "rows": 46,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_20Hz",
+    "rows": 61,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_25Hz",
+    "rows": 76,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_30Hz",
+    "rows": 91,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_40Hz",
+    "rows": 121,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_50Hz",
+    "rows": 145,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "sweep_touch_5Hz",
+    "rows": 16,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_state_60Hz_run1",
+    "rows": 3601,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_state_60Hz_run2",
+    "rows": 3575,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_state_60Hz_run3",
+    "rows": 3554,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_touch_30Hz_run1",
+    "rows": 1801,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_touch_30Hz_run2",
+    "rows": 1801,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_touch_30Hz_run3",
+    "rows": 1801,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "verified_touch_40Hz_run1",
+    "rows": 2336,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "warmup_angle",
+    "rows": 11,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "warmup_state",
+    "rows": 11,
+    "frequency_and_p95_recomputed": true
+  },
+  {
+    "name": "warmup_touch",
+    "rows": 11,
+    "frequency_and_p95_recomputed": true
+  }
+]

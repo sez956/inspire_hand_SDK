@@ -1,0 +1,12 @@
+{
+  "declared_model": "RH56DFTP-2L",
+  "transport": "FTDI D2XX UART / vendor RS485",
+  "adapter_serial": "REDACTED_ADAPTER_SN",
+  "baud": 115200,
+  "hand_id": 1,
+  "device_serial_number": "not established",
+  "motion_commands_sent": false,
+  "ok": false,
+  "error": "OSError: FT_OpenEx: FT_STATUS=2",
+  "transactions": []
+}

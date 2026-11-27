@@ -1,0 +1,41 @@
+{
+  "type": "user prompted spatial response check",
+  "physical_contact_timestamp_known": false,
+  "latency_verified": false,
+  "results": {
+    "index": {
+      "baseline_subtracted_max_by_group": {
+        "3000": 17,
+        "3370": 64,
+        "3740": 8,
+        "4110": 936,
+        "4480": 6,
+        "4900": 71
+      },
+      "index_tip_max_delta_raw": 936,
+      "index_tip_points_delta_gt_20": 37,
+      "index_pad_max_delta_raw": 19,
+      "palm_max_delta_raw": 71,
+      "index_pad_points_delta_gt_20": 0,
+      "palm_points_delta_gt_20": 1
+    },
+    "palm": {
+      "baseline_subtracted_max_by_group": {
+        "3000": 17,
+        "3370": 56,
+        "3740": 13,
+        "4110": 176,
+        "4480": 6,
+        "4900": 904
+      },
+      "index_tip_max_delta_raw": 168,
+      "index_tip_points_delta_gt_20": 3,
+      "index_pad_max_delta_raw": 176,
+      "palm_max_delta_raw": 904,
+      "index_pad_points_delta_gt_20": 9,
+      "palm_points_delta_gt_20": 40
+    }
+  },
+  "threshold_note": "20 raw above maximum baseline is a project observation threshold, not factory sensitivity",
+  "contact_execution_confirmed_by_user": true
+}

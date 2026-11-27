@@ -1,0 +1,22 @@
+{
+  "client_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "host_time_iso": "2026-11-27T14:36:41.319004+08:00",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "ip": "192.168.11.210",
+  "tcp_port": 6000,
+  "host_ip": "192.168.11.222",
+  "ethernet_link_Mbps": 100,
+  "serial_port": "COM18",
+  "serial_baud": 115200,
+  "serial_adapter_SN": "REDACTED_ADAPTER_SN",
+  "serial_driver_latency_ms": 16,
+  "device_model_declared": "RH56DFTP-2L",
+  "device_SN": "not verified",
+  "firmware_register_14_raw": "0x0118",
+  "tactile": "resistive 1062 uint16 / 17 regions",
+  "motion_clearance_confirmed_by_user": true,
+  "device_sample_sequence_available": false,
+  "device_sample_timestamp_available": false
+}

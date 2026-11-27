@@ -1,0 +1,62 @@
+{
+  "host_rx_unix_ns": 1795761822040619900,
+  "host_start_monotonic_ns": 192048294471500,
+  "host_end_monotonic_ns": 192048306492400,
+  "angle_raw": [
+    869,
+    872,
+    837,
+    858,
+    637,
+    139
+  ],
+  "force_g_equivalent": [
+    0,
+    27,
+    41,
+    38,
+    90,
+    37
+  ],
+  "force_N_equivalent": [
+    0.0,
+    0.2648,
+    0.4021,
+    0.3727,
+    0.8826,
+    0.3628
+  ],
+  "current_mA": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "error_code": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "status_code": [
+    255,
+    255,
+    255,
+    2,
+    2,
+    2
+  ],
+  "temperature_C": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    40
+  ],
+  "timestamp_source": "host; sequential reads; no device sample timestamp"
+}

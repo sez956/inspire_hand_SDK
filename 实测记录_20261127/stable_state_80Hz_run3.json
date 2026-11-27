@@ -1,0 +1,32 @@
+{
+  "name": "stable_state_80Hz_run3",
+  "kind": "state",
+  "transport": "Modbus TCP",
+  "target_hz": 80,
+  "duration_s_requested": 60,
+  "elapsed_s": 33.85866100000567,
+  "samples": 2686,
+  "request_count_per_batch": 6,
+  "response_batch_Hz": 79.34401242865887,
+  "rtt_p50_ms": 5.5323,
+  "rtt_p95_ms": 12.5971,
+  "rtt_p99_ms": 13.3476,
+  "rtt_max_ms": 41.6584,
+  "interval_p50_ms": 12.1827,
+  "interval_p95_ms": 19.7376,
+  "interval_p99_ms": 20.4251,
+  "interval_max_ms": 42.6046,
+  "overrun_count": 228,
+  "errors": [
+    {
+      "seq": 2687,
+      "error": "RuntimeError: Project test cutoff: 60 C"
+    }
+  ],
+  "payload_changes": 887,
+  "device_sample_rate_verified": false,
+  "sensor_to_host_latency_verified": false,
+  "raw_csv": "stable_state_80Hz_run3.csv",
+  "completed": false,
+  "rate_pass": false
+}

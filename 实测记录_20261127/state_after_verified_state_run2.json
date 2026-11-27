@@ -1,0 +1,87 @@
+{
+  "host_rx_unix_ns": 1795762530208458400,
+  "host_start_monotonic_ns": 192756472011800,
+  "host_end_monotonic_ns": 192756474843600,
+  "angle_raw": [
+    869,
+    872,
+    837,
+    857,
+    637,
+    139
+  ],
+  "force_g_equivalent": [
+    0,
+    23,
+    38,
+    35,
+    87,
+    34
+  ],
+  "force_N_equivalent": [
+    0.0,
+    0.2256,
+    0.3727,
+    0.3432,
+    0.8532,
+    0.3334
+  ],
+  "current_mA": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "current_raw_u16": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "current_valid": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "current_signed_i16_candidate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "current_interpretation": "0..2000 mA documented; other raw words are invalid until firmware semantics confirmed",
+  "error_code": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "status_code": [
+    255,
+    255,
+    255,
+    2,
+    2,
+    2
+  ],
+  "temperature_C": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    40
+  ],
+  "timestamp_source": "host; sequential reads; no device sample timestamp"
+}

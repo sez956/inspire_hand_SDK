@@ -1,0 +1,8 @@
+int32 mode0
+int32 mode1
+int32 mode2
+int32 mode3
+int32 mode4
+int32 mode5
+---
+bool mode_accepted

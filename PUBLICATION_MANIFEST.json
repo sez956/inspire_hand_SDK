@@ -1,0 +1,29 @@
+{
+  "source_package": "vendor SDK delivery dated 2025-09-12",
+  "prepared_date": "2026-11-27",
+  "copied_files": 1092,
+  "redacted_metadata_files": [
+    "手册配套工具/hand_rs485_test.py",
+    "手册配套工具/hardware_suite.py",
+    "实测记录_20261127/conditions.json",
+    "实测记录_20261127/initial_probe.json",
+    "实测记录_20261127/measurement_sources/hand_rs485_test.py",
+    "实测记录_20261127/measurement_sources/hardware_suite.py",
+    "实测记录_20261127/measurement_sources/original/hand_rs485_test.py",
+    "实测记录_20261127/measurement_sources/original/hardware_suite.py",
+    "实测记录_20261127/measurement_sources/resumed/hand_rs485_test.py",
+    "实测记录_20261127/measurement_sources/resumed/hardware_suite.py",
+    "实测记录_20261127/probe_com_success.json",
+    "实测记录_20261127/probe_native_corrected.json"
+  ],
+  "measurement_csv_values_modified": false,
+  "measurement_manifest_scope": "public sanitized subset, not private original archive",
+  "excluded_categories": [
+    "build outputs and caches",
+    "personal serial-number notes",
+    "network adapter configuration export",
+    "original desktop screenshots",
+    "local edited manuals and backups"
+  ],
+  "excluded_file_count": 1407
+}
