@@ -1,5 +1,10 @@
 灵巧手接入与控制速查 配套工具
 
+2026-11-30 Linux 更新：请优先阅读 Linux使用说明.txt，并运行 hand_linux.py。
+该入口支持 TCP 和 USB-RS485；TCP 使用标准库，串口使用 requirements-linux.txt 中的 pyserial。
+默认只读，动作需 --move --confirm-safe。本次仅做 Linux 离线验证，没有重新连接实物。
+下面保留原 Windows 工具与 2026-11-27 实测说明，不是 Linux 的当前安装步骤。
+
 目标：本地 SDK 2025_09_12 的 RH56DFTP 寄存器布局。
 由本次手册编写补充，不是因时官方 SDK。
 已在 2026-11-27 的 RH56DFTP-2L 上验证网口、串口、全手压阻读取和食指小幅动作。

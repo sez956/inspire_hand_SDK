@@ -28,10 +28,30 @@
 ```bash
 git clone --branch codex/sdk-links https://github.com/sez956/inspire_hand_SDK.git
 cd inspire_hand_SDK
-python "手册配套工具/hand_quickstart.py" --help
+python3 "手册配套工具/hand_linux.py" --help
 ```
 
 上面的帮助命令不连接硬件。默认网口状态读取和动作许可条件见 [工具说明](手册配套工具/工具说明.txt)。厂家示例主函数可能直接发送整手动作，首次接入不要直接运行。RS485、CAN、TCP 与不同代手不能混用地址、量程或初始化步骤。
+
+## Linux 最小接入 2026-11-30
+
+[Linux 使用说明](手册配套工具/Linux使用说明.txt)提供 Ubuntu / Debian 安装、网卡配置、串口权限、只读状态、单指动作和触觉读取步骤。入口为 [hand_linux.py](手册配套工具/hand_linux.py)，同时支持 TCP 与 USB-RS485，串口使用 [pyserial 3.5](手册配套工具/requirements-linux.txt)，不依赖 Windows DLL。
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r "手册配套工具/requirements-linux.txt"
+# 默认只读，不触发动作
+python3 "手册配套工具/hand_linux.py" --transport tcp --ip 192.168.11.210
+# 将端口替换为实际路径，不能沿用 Windows COM18
+python3 "手册配套工具/hand_linux.py" --transport rs485 --device /dev/ttyUSB0 --id 1
+```
+
+动作测试必须显式同时指定 `--move --confirm-safe`，先完成供电、固定、周边空闲和外部断电检查。程序不自动回程、不恢复参数，不是安全认证急停程序。Linux 离线测试覆盖模拟 TCP 和真实 pyserial 的 POSIX 虚拟串口；没有进行 Linux 实机动作或性能测试，历史 Windows 测量数据不变。
+
+```bash
+python3 -B -m unittest discover -s "手册配套工具" -p 'test_*.py' -v
+```
 
 ## 本次公开范围
 

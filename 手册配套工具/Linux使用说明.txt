@@ -1,0 +1,138 @@
+RH56DFTP Linux 最小接入与控制
+更新日期 2026-11-30
+
+一 适用范围与验证边界
+适用于手册中的四代 RH56DFTP 六轴布局，不适用于 RH56F1。
+本工具是手册补充程序，不是因时官方 SDK。
+在 Ubuntu 24.04 / WSL2、Python 3.12.3、pyserial 3.5 下完成离线测试。
+虚拟串口与模拟 TCP 测试不等于真实 USB 适配器、灵巧手或 Linux 性能验收。
+2026-11-27 的实机日志仍是当时 Windows 环境的历史证据，不修改、不冒充 Linux 实测。
+
+二 下载和安装
+以下命令针对 Ubuntu / Debian，其他发行版使用对应的软件包管理器。
+
+sudo apt update
+sudo apt install -y git python3 python3-venv
+git clone --branch codex/sdk-links https://github.com/sez956/inspire_hand_SDK.git
+cd inspire_hand_SDK
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r "手册配套工具/requirements-linux.txt"
+python3 "手册配套工具/hand_linux.py" --help
+
+以后打开新终端，先进入仓库并 source .venv/bin/activate。
+TCP 只用 Python 标准库；pyserial==3.5 只为串口所需。
+不要安装名为 serial 的同名包，不需要 ftd2xx.dll、Wine 或厂商 Windows DLL。
+运行时保持 hand_linux.py 与 hand_quickstart.py 在同一目录。
+
+三 网口只读接入
+手独立供电 24 V，使用原配网口转接线，普通电脑网口不提供驱动电源。
+先确认实际网卡名，下列 enp3s0 只是示例，不得照搬到 Wi-Fi 或远程管理网卡。
+
+ip -br link
+ip -br address
+sudo ip link set dev enp3s0 up
+sudo ip address add 192.168.11.222/24 dev enp3s0
+ip route get 192.168.11.210
+python3 "手册配套工具/hand_linux.py" --transport tcp --ip 192.168.11.210
+
+已有该地址时不要重复添加，不设置默认网关；这些 ip 命令是临时配置。
+需要长期使用时，在 NetworkManager 等实际网络管理器中配置，勿覆盖已有网络。
+不能仅凭 ping 不通判定 TCP 不通。超时先查电源、链路、子网、路由、防火墙和端口。
+TCP 端口默认 6000，Modbus Unit ID 固定 0xFF，不是串口 HAND_ID。
+两根线同时接上不代表可以同时运行多个控制程序，测试前退出上位机和其他驱动。
+
+四 USB-RS485 只读接入
+需要 USB 转 RS485 适配器及正确 A/B 线，不是把 USB-TTL 直连 RS485。
+常见 FT232R 使用 Linux ftdi_sio/usbserial 内核驱动；按实际适配器核对。
+
+lsusb
+python3 -m serial.tools.list_ports -v
+ls -l /dev/serial/by-id/
+ls -l /dev/ttyUSB* /dev/ttyACM*
+id -nG
+
+Ubuntu / Debian 常用 dialout 组；先检查设备所属组，再添加当前用户：
+sudo usermod -aG dialout "$USER"
+注销并重新登录后重新激活虚拟环境，或在当前终端 newgrp dialout。
+不要 chmod 777，不建议 sudo 运行控制程序。
+
+下面 /dev/ttyUSB0 必须换成实际端口，推荐使用已核对的 /dev/serial/by-id/... 稳定路径。
+不要把多个设备的通配符整体作为 --device 参数。插拔或换手后重新确认路径和 ID。
+
+python3 "手册配套工具/hand_linux.py" \
+  --transport rs485 --device /dev/ttyUSB0 --baud 115200 --id 1
+
+该分支使用因时 EB90/90EB 私有帧，115200 bit/s、8N1、无流控，不是 Modbus RTU。
+先读 ID 寄存器 1000，再读取角度、力、电流、错误、状态、温度。
+ID 回读只能确认通信地址，不证明型号或 SN。软件不会主动扫描、改 ID、改波特率或清故障。
+Permission denied 表示先处理端口权限；设备忙时关闭上位机、其他串口工具和冲突服务。
+WSL 不会自动拥有 Windows USB 设备，实际使用需另行配置 USB 转接；推荐原生 Linux。
+
+五 最小动作测试
+先确认机型和左/右手，固定牢靠、24 V 供电稳定、食指周围无人无物，并备好外部断电措施。
+只读状态正常后，选择一种连接方式，不要两条命令都运行：
+
+python3 "手册配套工具/hand_linux.py" \
+  --transport tcp --ip 192.168.11.210 --move --confirm-safe
+
+python3 "手册配套工具/hand_linux.py" \
+  --transport rs485 --device /dev/ttyUSB0 --baud 115200 --id 1 \
+  --move --confirm-safe
+
+程序拒绝非零错误码、异常角度、任一路温度 >=50 C、异常参数和食指零速度/零力限值。
+50 C 是本示例的保守软件门槛，不是厂商温度额定值或安全认证保护。
+只调整食指：速度不超过 100 raw，力阈值不超过 200 g 等效力；已有更低正值则保留。
+目标在当前位置 +/-20 raw，接近 1000 时改为减 20，其余五路角度写 -1，速度和力限值保持原值。
+20 raw 是归一化量程 2%，不是 20 度。200 g 等效力约 1.96 N，不代表对人安全。
+写 SPEED_SET 1522、FORCE_SET 1498、ANGLE_SET 1486，回读目标并轮询实际角度。
+实际角度进入目标 +/-5 raw 才报告 feedback_within_5_raw=true，不能只凭写确认报告到位。
+程序不自动回程，不恢复旧参数，不写 Flash；低速低力参数保留到之后修改或设备复位。
+超时、协议异常、Ctrl+C 时关闭连接并退出，不发送自动回程或安全急停命令。
+断开通信不等于停止，设备可能继续之前的动作；异常时按现场外部断电方案处理。
+进程退出码：0 表示请求完成，1 表示通信/反馈失败，2 表示参数错误，130 表示用户中断。
+
+六 状态与触觉读取
+六轴顺序：小指、无名指、中指、食指、拇指弯曲、拇指旋转；食指为 Python 下标 3。
+angle_raw 为 0..1000，无量纲；force_g_equivalent 有符号，非直接 N。
+current_mA 超出手册范围时为 null，同时保留原值和有效标志。
+状态由六次顺序读取组成，不是同一设备采样时刻的快照。
+host_rx_unix_ns 为主机读取完成时间，monotonic 字段用于时间差，没有设备采样时间戳。
+
+已确认压阻式的完整网口读取：
+python3 "手册配套工具/hand_linux.py" --transport tcp --touch resistive
+
+电容 TS 仅在确认配置后使用 --touch capacitive；本机不是已确认的 TS 配置。
+压阻返回按地址分组的 1062 个数值，不是视触觉图像。
+触觉多事务分批读取不能保证同时采样；时间戳是主机整批完成时刻。
+本示例不开放串口触觉；不要据此推断厂家所有固件均不支持该功能。
+
+七 只读频率复测
+输出文件指定新路径，不覆盖历史证据；以下仅为请求频率，不承诺手端刷新频率。
+
+python3 "手册配套工具/hand_linux.py" \
+  --measure angle --hz 10 --duration 60 --csv angle_linux_10Hz.csv
+python3 "手册配套工具/hand_linux.py" \
+  --measure state --hz 10 --duration 60 --csv state_linux_10Hz.csv
+python3 "手册配套工具/hand_linux.py" \
+  --measure resistive --hz 10 --duration 60 --csv touch_linux_10Hz.csv
+python3 "手册配套工具/hand_linux.py" \
+  --transport rs485 --device /dev/ttyUSB0 --baud 115200 --id 1 \
+  --measure state --hz 10 --duration 60 --csv serial_state_linux_10Hz.csv
+
+成功批次率用 Hz，batch_rtt_ms 等时差用 ms。
+批次响应率不是新样本率，往返耗时不是传感器到主机单向延迟。
+本次没有在 Linux 上连接实物，Linux 默认实测频率、稳定上限与端到端延迟均待测。
+
+八 离线验证
+在已激活虚拟环境的仓库根目录执行，不连接真实灵巧手：
+python3 -B -m unittest discover -s "手册配套工具" -p 'test_*.py' -v
+
+test_hand_linux.py 包含 POSIX PTY + pyserial、localhost TCP、分包与校验、只读默认、
+拒绝未确认动作、食指范围与参数保留、故障与超温拒绝动作、超时不误报成功等测试。
+hand_rs485_test.py、hardware_suite.py 及 measurement_sources 保留为历史 Windows 测量工具，
+不是本版 Linux 最小运行入口；不要把历史 Windows 的测试命令照搬到 Linux。
+
+参考：
+https://pyserial.readthedocs.io/en/latest/pyserial_api.html
+https://docs.python.org/3.12/library/venv.html

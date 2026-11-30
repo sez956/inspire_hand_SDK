@@ -16,6 +16,7 @@
 *.pdb
 *.tmp
 *.log
+.venv/
 ~$*
 
 # Private local material is intentionally not published
